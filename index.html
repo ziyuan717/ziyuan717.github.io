@@ -1,0 +1,303 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>ziyuan 的个人博客</title>
+    <style>
+        * { margin: 0; padding: 0; box-sizing: border-box; }
+        body {
+            font-family: 'Segoe UI', 'Microsoft YaHei', sans-serif;
+            background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+            min-height: 100vh;
+            color: #333;
+        }
+        .container { max-width: 900px; margin: 0 auto; padding: 40px 20px; }
+        .header {
+            text-align: center;
+            padding: 50px 30px;
+            background: rgba(255,255,255,0.95);
+            border-radius: 16px;
+            box-shadow: 0 10px 40px rgba(0,0,0,0.15);
+            margin-bottom: 30px;
+        }
+        .avatar {
+            width: 150px;
+            height: 150px;
+            border-radius: 50%;
+            border: 5px solid #667eea;
+            object-fit: cover;
+            margin-bottom: 20px;
+        }
+        .header h1 {
+            font-size: 2.2em;
+            color: #444;
+            margin-bottom: 8px;
+        }
+        .header p.subtitle {
+            font-size: 1.1em;
+            color: #888;
+            margin-bottom: 15px;
+        }
+        .tag {
+            display: inline-block;
+            background: linear-gradient(90deg, #667eea, #764ba2);
+            color: white;
+            padding: 6px 18px;
+            border-radius: 20px;
+            font-size: 0.9em;
+            margin: 3px;
+        }
+        .section {
+            background: rgba(255,255,255,0.95);
+            border-radius: 16px;
+            box-shadow: 0 10px 40px rgba(0,0,0,0.12);
+            padding: 35px;
+            margin-bottom: 25px;
+        }
+        .section h2 {
+            font-size: 1.5em;
+            color: #555;
+            border-left: 4px solid #667eea;
+            padding-left: 15px;
+            margin-bottom: 20px;
+        }
+        .section h3 {
+            color: #667eea;
+            margin-top: 18px;
+            margin-bottom: 10px;
+            font-size: 1.15em;
+        }
+        .section p, .section li {
+            line-height: 1.9;
+            color: #555;
+            font-size: 1.02em;
+        }
+        .section ul { padding-left: 22px; }
+        .section li { margin-bottom: 8px; }
+
+        /* 图片展示区域 */
+        .image-showcase {
+            display: flex;
+            gap: 25px;
+            flex-wrap: wrap;
+            margin-top: 20px;
+        }
+        .image-card {
+            flex: 1;
+            min-width: 300px;
+            background: #f8f9ff;
+            border-radius: 12px;
+            overflow: hidden;
+            border: 2px solid #e8ecf8;
+            text-align: center;
+            transition: transform 0.3s ease, box-shadow 0.3s ease;
+        }
+        .image-card:hover {
+            transform: translateY(-5px);
+            box-shadow: 0 8px 25px rgba(102,126,234,0.25);
+        }
+        .image-card img {
+            width: 100%;
+            max-height: 250px;
+            object-fit: contain;
+            display: block;
+            background: white;
+        }
+        .image-label {
+            padding: 14px;
+            font-size: 0.92em;
+            color: #777;
+            background: #f0f2fa;
+            font-weight: 600;
+        }
+        .image-label code {
+            color: #667eea;
+            background: rgba(102,126,234,0.1);
+            padding: 2px 8px;
+            border-radius: 4px;
+            font-size: 0.88em;
+        }
+
+        .footer {
+            text-align: center;
+            padding: 25px;
+            color: rgba(255,255,255,0.75);
+            font-size: 0.9em;
+        }
+        .footer a { color: white; text-decoration: none; }
+        .highlight {
+            background: linear-gradient(120deg, #a8b5ff 0%, #a8b5ff 100%);
+            background-repeat: no-repeat;
+            background-size: 100% 35%;
+            background-position: 0 85%;
+            padding: 0 4px;
+            font-weight: 600;
+        }
+        .skill-bar {
+            background: #eee;
+            border-radius: 10px;
+            height: 26px;
+            margin: 8px 0;
+            position: relative;
+        }
+        .skill-fill {
+            height: 100%;
+            border-radius: 10px;
+            background: linear-gradient(90deg, #667eea, #764ba2);
+            display: flex;
+            align-items: center;
+            justify-content: flex-end;
+            padding-right: 12px;
+            color: white;
+            font-size: 0.82em;
+            font-weight: 600;
+            animation: fillWidth 1s ease-out forwards;
+        }
+        @keyframes fillWidth {
+            from { width: 0%; }
+        }
+    </style>
+</head>
+<body>
+    <!-- ========== 头部 ========== -->
+    <div class="container">
+        <div class="header">
+            <!-- 绝对路径图片：GitHub头像URL -->
+            <img src="https://avatars.githubusercontent.com/ziyuan717" alt="头像" class="avatar" title="绝对路径图片示例：使用完整的网络URL地址">
+            <h1>👋 你好，我是 ziyuan</h1>
+            <p class="subtitle">Java Web 开发学习者 | 热爱编程与探索</p>
+            <div>
+                <span class="tag">🌐 Java Web</span>
+                <span class="tag">💻 Servlet &amp; JSP</span>
+                <span class="tag">🗄️ MySQL / SQLite</span>
+                <span class="tag">🎓 在校学生</span>
+                <span class="tag">🐱 GitHub Pages</span>
+            </div>
+        </div>
+
+        <!-- ========== 关于我 ========== -->
+        <div class="section">
+            <h2>📖 关于我</h2>
+            <p>你好！欢迎来到我的个人博客。我是 <span class="highlight">ziyuan</span>，一名正在学习 Java Web 开发的学生。</p>
+            <br>
+            <p>这个博客是我在 JavaWeb 课程<span class="highlight">实验七</span>中创建的，通过 GitHub Pages 托管发布。在这里，我会记录学习过程中的点滴和项目实践。</p>
+            <br>
+            <h3>🎯 我的兴趣方向</h3>
+            <ul>
+                <li><strong>后端开发：</strong>Serlvet、JSP、Spring 等框架的学习与实践</li>
+                <li><strong>数据库技术：</strong>JDBC 编程、SQL 查询优化、数据库设计</li>
+                <li><strong>前端技术：</strong>HTML5/CSS3/JavaScript，Bootstrap 框架</li>
+                <li><strong>开源社区：</strong>在 GitHub 上学习优秀开源项目的代码</li>
+            </ul>
+        </div>
+
+        <!-- ========== 图片路径演示（实验核心要求）========== -->
+        <div class="section">
+            <h2>🖼️ 实验七 — 图片路径演示</h2>
+            <p>本次实验要求展示两种图片引用方式：<strong>绝对路径</strong> 和 <strong>相对路径</strong>。</p>
+
+            <div class="image-showcase">
+                <!-- 绝对路径图片 -->
+                <div class="image-card">
+                    <img src="https://avatars.githubusercontent.com/ziyuan717?s=400" alt="绝对路径图片" onerror="this.style.display='none'; this.nextElementSibling.style.display='flex'">
+                    <div style="display:none;width:100%;height:200px;background:#f0f0f0;align-items:center;justify-content:center;color:#999;">图片加载中...</div>
+                    <div class="image-label">
+                        ✅ <strong>绝对路径（Absolute Path）</strong><br>
+                        使用完整的外部 URL 地址<br>
+                        <code>https://avatars.githubusercontent.com/...</code>
+                    </div>
+                </div>
+
+                <!-- 相对路径图片 -->
+                <div class="image-card">
+                    <!-- 相对路径：相对于当前 HTML 文件所在目录 -->
+                    <img src="images/welcome.svg" alt="相对路径图片" onerror="this.style.display='none'; this.nextElementSibling.style.display='flex'">
+                    <div style="display:none;width:100%;height:200px;background:#f0f0f0;align-items:center;justify-content:center;color:#999;">图片加载中...</div>
+                    <div class="image-label">
+                        ✅ <strong>相对路径（Relative Path）</strong><br>
+                        使用相对于当前文件的位置<br>
+                        <code>images/welcome.svg</code>
+                    </div>
+                </div>
+            </div>
+
+            <br><br>
+            <h3>📝 路径说明</h3>
+            <table style="width:100%;border-collapse:collapse;margin-top:12px;font-size:0.96em;">
+                <tr style="background:#f0f2fa;">
+                    <th style="padding:10px;border:1px solid #dde3f0;text-align:left;">路径类型</th>
+                    <th style="padding:10px;border:1px solid #dde3f0;text-align:left;">写法示例</th>
+                    <th style="padding:10px;border:1px solid #dde3f0;text-align:left;">特点</th>
+                </tr>
+                <tr>
+                    <td style="padding:10px;border:1px solid #dde3f0;"><strong>绝对路径</strong></td>
+                    <td style="padding:10px;border:1px solid #dde3f0;"><code>https://example.com/img/photo.jpg</code></td>
+                    <td style="padding:10px;border:1px solid #dde3f0;">包含完整协议+域名+路径，在任何页面都能访问</td>
+                </tr>
+                <tr>
+                    <td style="padding:10px;border:1px solid #dde3f0;"><strong>相对路径</strong></td>
+                    <td style="padding:10px;border:1px solid #dde3f0;"><code>images/photo.jpg</code></td>
+                    <td style="padding:10px;border:1px solid #dde3f0;">相对于当前 HTML 文件位置，更便于本地部署</td>
+                </tr>
+            </table>
+        </div>
+
+        <!-- ========== 技能展示 ========== -->
+        <div class="section">
+            <h2>⚡ 技能水平</h2>
+            
+            <p><strong>Java 基础</strong></p>
+            <div class="skill-bar"><div class="skill-fill" style="width:80%;">80%</div></div>
+
+            <p><strong>Servlet / JSP</strong></p>
+            <div class="skill-bar"><div class="skill-fill" style="width:70%;">70%</div></div>
+
+            <p><strong>MySQL / SQLite 数据库</strong></p>
+            <div class="skill-bar"><div class="skill-fill" style="width:65%;">65%</div></div>
+
+            <p><strong>HTML / CSS / JavaScript</strong></p>
+            <div class="skill-bar"><div class="skill-fill" style="width:60%;">60%</div></div>
+        </div>
+
+        <!-- ========== 项目经历 ========== -->
+        <div class="section">
+            <h2>🚀 课程项目</h2>
+            
+            <h3>📦 实验3-4：Servlet容器与会话管理</h3>
+            <ul>
+                <li>学习 Servlet 生命周期、配置部署（web.xml）</li>
+                <li>实现 Session 会话管理和 Cookie 读写操作</li>
+                <li>掌握 Tomcat 服务器的配置与使用</li>
+            </ul>
+
+            <h3>🛒 实验5：JDBC 图书管理系统</h3>
+            <ul>
+                <li>使用 JDBC 连接 SQLite 数据库进行数据操作</li>
+                <li>实现了图书分类浏览、搜索功能</li>
+                <li>集成 Bootstrap 框架美化界面，AJAX 局部刷新</li>
+            </ul>
+
+            <h3>🏗️ 实验6：MVC 架构重构</h3>
+            <ul>
+                <li>将 JSP 直连数据库重构为 MVC 分层架构</li>
+                <li>VO / DAO / Service / Controller 四层分离</li>
+                <li>Controller 返回 JSON 数据，前后端解耦</li>
+            </ul>
+        </div>
+
+        <!-- ========== 联系方式 ========== -->
+        <div class="section">
+            <h2>📬 联系方式</h2>
+            <p>
+                🌐 <strong>GitHub：</strong><a href="https://github.com/ziyuan717">https://github.com/ziyuan717</a><br>
+                💻 <strong>博客地址：</strong><a href="https://ziyuan717.github.io/">https://ziyuan717.github.io/</a>
+            </p>
+        </div>
+
+        <div class="footer">
+            <p>© 2026 ziyuan | Powered by <a href="https://pages.github.com/" target="_blank">GitHub Pages</a> | JavaWeb 实验七作业</p>
+        </div>
+    </div>
+</body>
+</html>
